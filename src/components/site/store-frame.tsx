@@ -45,7 +45,7 @@ export async function StoreFrame({ children }: { children: ReactNode }) {
             {contact.whatsapp && <WhatsAppFloat number={contact.whatsapp} />}
             <Footer categories={categories} collections={collections} settings={settings} />
             {showMockProducts && (
-              <p title="Set SHOW_MOCK_PRODUCTS=false in .env and restart to show artwork from Supabase." className="fixed bottom-4 left-16 z-30 flex items-center gap-2 rounded-full border border-glow/60 bg-wall-deep/95 px-3.5 py-2 text-xs font-medium text-white shadow-panel print:hidden">
+              <p title="These pieces show how the store will look. They cannot be ordered." className="fixed bottom-4 left-16 z-30 flex items-center gap-2 rounded-full border border-glow/60 bg-wall-deep/95 px-3.5 py-2 text-xs font-medium text-white shadow-panel print:hidden">
                 <Eye className="size-3.5 text-glow" aria-hidden />Sample artwork<span className="max-sm:sr-only"> preview, not for sale</span>
               </p>
             )}

@@ -3,20 +3,20 @@ import { readMockSwitch } from "@/config/data-source";
 
 describe("SHOW_MOCK_PRODUCTS", () => {
   it("is off unless it says true", () => {
-    for (const value of [undefined, "", "false", "1", "yes", "ture"]) expect(readMockSwitch({ SHOW_MOCK_PRODUCTS: value, NODE_ENV: "development" })).toEqual({ enabled: false, ignored: false });
-    expect(readMockSwitch({ SHOW_MOCK_PRODUCTS: " TRUE ", NODE_ENV: "development" }).enabled).toBe(true);
+    for (const value of [undefined, "", "false", "1", "yes", "ture"]) expect(readMockSwitch({ SHOW_MOCK_PRODUCTS: value })).toBe(false);
+    expect(readMockSwitch({ SHOW_MOCK_PRODUCTS: " TRUE " })).toBe(true);
   });
-  it("never works in production, and says so", () => {
-    expect(readMockSwitch({ SHOW_MOCK_PRODUCTS: "true", NODE_ENV: "production" })).toEqual({ enabled: false, ignored: true });
+  it("works the same in production", () => {
+    for (const mode of ["development", "production"]) expect(readMockSwitch({ SHOW_MOCK_PRODUCTS: "true", NODE_ENV: mode })).toBe(true);
   });
 });
 
-describe("the sample catalogue", () => {
+describe("the sample catalogue on a published site", () => {
   let mock: typeof import("@/services/mock-catalogue"), orders: typeof import("@/services/orders");
   beforeAll(async () => {
     vi.resetModules();
     vi.stubEnv("SHOW_MOCK_PRODUCTS", "true");
-    vi.stubEnv("NODE_ENV", "development");
+    vi.stubEnv("NODE_ENV", "production");
     mock = await import("@/services/mock-catalogue");
     orders = await import("@/services/orders");
   }, 60_000);

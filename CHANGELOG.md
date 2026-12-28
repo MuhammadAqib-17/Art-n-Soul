@@ -13,6 +13,8 @@
 - Setup, check and live test commands, demonstration content, and guides.
 
 ### 28 December 2026
+- Changed: `SHOW_MOCK_PRODUCTS` now works on the published site too. Sample pieces still cannot be ordered.
+- Fixed: the published site used `localhost` in shared links, the sitemap and account emails when Vercel had no real address.
 - Fixed: several large photographs in one custom request could be refused on Vercel, which limits a request to 4.5 MB. The browser now shrinks them to fit.
 - Changed: the store is now called Art n Soul, with its own logo on the website, dashboard, invoices, emails, browser tab, installed app and shared links.
 - Changed: the homepage no longer shows "Special Offers" and "Already Taken to Heart". The offers page and discounts work as before.

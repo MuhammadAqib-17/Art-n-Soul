@@ -19,7 +19,7 @@
 - [x] SQL accepted by PostgreSQL's parser and reviewed by hand
 - [x] Setup guides and project documentation
 - [x] New design for the store, accounts and dashboard (28 December 2026)
-- [x] Sample artwork switch (`SHOW_MOCK_PRODUCTS`), off by default and ignored in production
+- [x] Sample artwork switch (`SHOW_MOCK_PRODUCTS`), off by default, the same in development and production
 
 ## Needs your accounts
 

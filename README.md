@@ -48,19 +48,19 @@ Put these in `.env` in the project folder (`.env.example` is the empty form). Na
 | `NEXT_PUBLIC_VAPID_PUBLIC_KEY` | `npx web-push generate-vapid-keys` | For alerts |
 | `VAPID_PRIVATE_KEY` (private) | The same command | For alerts |
 | `VAPID_SUBJECT` | `mailto:` and your email address | For alerts |
-| `SHOW_MOCK_PRODUCTS` | `true` shows the sample artwork instead of your store, for design work. Without it, or on a published site, your own artwork is shown | No |
+| `SHOW_MOCK_PRODUCTS` | `true` shows the sample artwork instead of your store. `false`, or nothing, shows your own artwork | No |
 | `ADMIN_EMAIL` | Your address, used once by `npm run admin:create` | For setup |
 
 **After any change:** stop `npm run dev` and start it again. On a published site, build again as well, because `NEXT_PUBLIC_` values are fixed when the site is built.
 
 ## Sample artwork or your own
 
-`SHOW_MOCK_PRODUCTS` in `.env` decides what the website shows on your computer.
+`SHOW_MOCK_PRODUCTS` decides what the website shows: in `.env` on your computer, and in Vercel under Settings > Environment Variables on the published site. In Vercel, redeploy after changing it.
 
 - `true`: the 43 sample pieces with their categories, collections and offers. They are never written to Supabase and cannot be ordered. Each page carries a small "Sample artwork" note.
 - `false`: only what is in your dashboard. An empty store shows empty states, never sample pieces.
 
-The dashboard always works with the real store. A published site ignores the switch.
+The dashboard always works with the real store. Set it to `false` in Vercel before you start selling.
 
 ## How to change things
 

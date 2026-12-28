@@ -56,7 +56,7 @@ An online store for one artist: cash-on-delivery orders, custom artwork requests
 
 - An order or request is saved first. Email and push run in `after()` and must never fail it. `email_logs.dedupe_key` stops duplicates.
 - Three separate channels: live dashboard updates, push (`PUSH_NOTIFICATIONS_ENABLED`, on by default) and email (`RESEND_EMAIL_ENABLED`, off by default). None may depend on another. Email that is off leaves no trace: no log, no client, no call.
-- Sample artwork is never written to the database, cannot be ordered (`placeOrder` refuses it) and is ignored in production. The dashboard always shows the real store.
+- Sample artwork is never written to the database, and cannot be ordered (`placeOrder` refuses it). The switch works the same in development and production. The dashboard always shows the real store.
 - Notifications are created by database triggers. A live event only shows a toast and refreshes the page, so the page always reads through RLS.
 - `availability` is derived by a trigger from `stock_quantity`, `reserved_quantity` and `on_hold`. Never write it.
 - Public reads are cached with tags. After a change, call `updateTag` with the same tag.

@@ -5,12 +5,17 @@
  */
 const text = (value: string | undefined, fallback = "") => value?.trim() || fallback;
 
+/** On Vercel, a missing address or one copied from a computer gives way to the published one. */
+const PUBLISHED_URL = "https://art-n-soul-ruby.vercel.app";
+const askedUrl = text(process.env.NEXT_PUBLIC_SITE_URL, "http://localhost:3000");
+const siteUrl = process.env.NEXT_PUBLIC_VERCEL_ENV && /^https?:\/\/(localhost|127\.0\.0\.1)\b/.test(askedUrl) ? PUBLISHED_URL : askedUrl;
+
 export const brand = {
   name: text(process.env.NEXT_PUBLIC_BRAND_NAME, "Art n Soul"),
   tagline: text(process.env.NEXT_PUBLIC_BRAND_TAGLINE),
   logoUrl: text(process.env.NEXT_PUBLIC_LOGO_URL),
   currency: text(process.env.NEXT_PUBLIC_CURRENCY, "PKR"),
-  siteUrl: text(process.env.NEXT_PUBLIC_SITE_URL, "http://localhost:3000").replace(/\/+$/, ""),
+  siteUrl: siteUrl.replace(/\/+$/, ""),
 } as const;
 
 export type Picture = { src: string; width: number; height: number };
