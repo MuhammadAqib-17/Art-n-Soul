@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme {
+  /* The palette: ivory paper, forest green, gold. Use these names, not raw colours. */
+  --color-paper: #fbf4ec;
+  --color-linen: #f3e6d8;
+  --color-card: #fdf8f1;
+  --color-line: #e6d2b6;
+  --color-gilt: #dfb981;
+  --color-ink: #14211b;
+  --color-umber: #5c4d3f;
+  --color-brass: #8a5a14;
+  --color-gold: #a56d17;
+  --color-glow: #e2b765;
+  --color-wall: #0f3d2b;
+  --color-wall-deep: #0c3325;
+  --color-moss: #17553d;
+  --color-sage: #dfe6d6;
+  --color-madder: #9c3524;
+  --color-leaf: #2f6b4a;
+
+  --font-display: var(--font-source-serif), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-hanken), "Segoe UI", system-ui, sans-serif;
+
+  --breakpoint-xs: 24rem;
+  --breakpoint-3xl: 112rem;
+
+  --ease-soft: cubic-bezier(0.22, 0.7, 0.2, 1);
+  --shadow-hung: 0 1px 2px rgb(50 28 8 / 0.25), 0 14px 28px -10px rgb(50 28 8 / 0.4);
+  --shadow-lift: 0 1px 2px rgb(74 48 18 / 0.06), 0 14px 30px -16px rgb(74 48 18 / 0.32);
+  --shadow-panel: 0 24px 60px -24px rgb(74 48 18 / 0.45);
+
+  --animate-shimmer: shimmer 1.8s linear infinite;
+  --animate-page: page-in 0.5s var(--ease-soft) both;
+
+  @keyframes shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+  }
+  @keyframes page-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+@layer base {
+  html { scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+  h1, h2, h3 { @apply font-display; font-weight: 600; line-height: 1.14; letter-spacing: -0.024em; font-optical-sizing: auto; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  a, button, input, select, textarea, summary, [tabindex] { outline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--color-brass); }
+  .on-wall :focus-visible, .on-wall:focus-visible { outline-color: var(--color-glow); }
+  button, summary, select, label[for] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  ::selection { background: var(--color-glow); color: var(--color-ink); }
+  dialog { color: inherit; }
+}
+
+@keyframes drawer-in { from { opacity: 0; transform: translateX(-18px); } }
+@keyframes lamp-on { from { opacity: 0; } }
+@keyframes picture-lit { from { filter: brightness(0.32) saturate(0.6); } }
+
+/* Page frame: comfortable gutters on phones, a firm maximum on very wide screens. */
+@utility shell {
+  width: 100%;
+  max-width: 92rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.125rem, 5.2vw, 5rem);
+}
+@utility section { padding-block: clamp(2.75rem, 5vw, 4.75rem); }
+
+@utility title-xl { font-size: clamp(2.125rem, 1.6rem + 2.2vw, 3.5rem); }
+@utility title-lg { font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.625rem); }
+@utility title-md { font-size: clamp(1.3125rem, 1.2rem + 0.5vw, 1.625rem); }
+@utility lede { font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem); line-height: 1.6; }
+
+/* A link that draws its own underline. */
+@utility line-link {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+  padding-bottom: 0.2em;
+  transition: background-size 0.45s var(--ease-soft);
+  &:hover { background-size: 0 1px; background-position: 100% 100%; }
+}
+
+@utility field {
+  @apply block w-full border border-[#dcc39c] bg-[#fffdf9] px-3.5 text-ink;
+  min-height: 3rem;
+  border-radius: 0.7rem;
+  transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+  &::placeholder { color: color-mix(in srgb, var(--color-umber) 75%, transparent); }
+  &:hover { border-color: var(--color-brass); }
+  &:focus { background-color: #fff; border-color: var(--color-brass); box-shadow: 0 0 0 3px rgb(226 183 101 / 0.28); }
+  &[aria-invalid="true"] { border-color: var(--color-madder); }
+}
+@layer utilities {
+  textarea.field { padding-block: 0.75rem; min-height: 8rem; resize: vertical; }
+  select.field {
+    appearance: none;
+    padding-right: 2.5rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235c4d3f' stroke-width='1.5'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+  }
+}
+
+@utility skeleton {
+  background: linear-gradient(90deg, var(--color-linen) 30%, #faf1e6 50%, var(--color-linen) 70%) 0 0 / 200% 100%;
+  animation: var(--animate-shimmer);
+  border-radius: 0.75rem;
+}
+/* A raised panel: the one card surface used by the store and the dashboard. */
+@utility panel {
+  background: var(--color-card);
+  border: 1px solid #ead3b1;
+  border-radius: 1rem;
+  box-shadow: var(--shadow-lift);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@layer components {
+  /* Drawers and modals are native <dialog> elements: focus trapping, Escape and
+     background inertness come from the browser. */
+  .sheet { border: 0; padding: 0; margin: 0; max-width: none; max-height: none; background: transparent; overflow: hidden; }
+  .sheet::backdrop { background: rgb(8 30 21 / 0.55); opacity: 0; transition: opacity 0.35s var(--ease-soft); }
+  .sheet[data-shown="true"]::backdrop { opacity: 1; }
+  .sheet > .sheet-body { transition: transform 0.42s var(--ease-soft), opacity 0.3s; }
+  .sheet[data-side="left"] > .sheet-body { transform: translateX(-100%); }
+  .sheet[data-side="right"] > .sheet-body { transform: translateX(100%); }
+  .sheet[data-side="top"] > .sheet-body { transform: translateY(-100%); }
+  .sheet:is([data-side="center"], [data-side="full"]) > .sheet-body { transform: translateY(12px); opacity: 0; }
+  .sheet[data-shown="true"] > .sheet-body { transform: none; opacity: 1; }
+  html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

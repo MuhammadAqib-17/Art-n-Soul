@@ -1,0 +1,36 @@
+/* Dashboard-only pieces. Colours come from the shared palette in globals.css. */
+@reference "../../app/globals.css";
+
+@layer components {
+  .adm-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+  .adm-table thead { background: color-mix(in srgb, var(--color-linen) 65%, transparent); border-bottom: 1px solid var(--color-line); }
+  .adm-table th { padding: 0.7rem 1rem; text-align: left; font-size: 0.8125rem; font-weight: 600; color: var(--color-umber); white-space: nowrap; }
+  .adm-table td { padding: 0.7rem 1rem; vertical-align: middle; }
+  .adm-table tbody tr { transition: background-color 0.2s; }
+  .adm-table tbody tr + tr { border-top: 1px solid var(--color-line); }
+  .adm-table tbody tr:hover { background: color-mix(in srgb, var(--color-linen) 42%, transparent); }
+
+  /* On phones every row becomes a small card, and each cell names itself. */
+  @media (width < 48rem) {
+    .adm-stack, .adm-stack tbody { display: block; }
+    .adm-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .adm-stack tr { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 1rem; padding: 0.85rem 1rem; }
+    .adm-stack td { display: block; min-width: 0; max-width: none; padding: 0; text-align: left !important; white-space: normal; overflow-wrap: anywhere; }
+    .adm-stack td[data-label]::before { content: attr(data-label); display: block; font-size: 0.75rem; line-height: 1.5; color: var(--color-umber); }
+    .adm-stack td[data-main] { grid-column: 1 / -1; padding-bottom: 0.25rem; padding-right: 2.5rem; }
+    .adm-stack td:not([data-label], [data-main]) { grid-column: 1 / -1; }
+    .adm-stack td[data-corner] { position: absolute; right: 0.4rem; top: 0.6rem; }
+    .adm-stack td:empty { display: none; }
+  }
+
+  /* Rows that lead somewhere, used in every list. */
+  .adm-list > li { transition: background-color 0.2s; }
+  .adm-list > li + li { border-top: 1px solid var(--color-line); }
+  .adm-list > li:hover { background: color-mix(in srgb, var(--color-linen) 42%, transparent); }
+  .adm-thumb { position: relative; display: block; flex: none; overflow: hidden; border-radius: 0.6rem; background: var(--color-linen); }
+  .adm-tab { display: inline-flex; align-items: center; min-height: 2.75rem; padding-inline: 1rem; border: 1px solid var(--color-line); border-radius: 0.7rem; background: var(--color-card); font-size: 0.875rem; font-weight: 600; white-space: nowrap; transition: background-color 0.2s, border-color 0.2s, color 0.2s; }
+  .adm-tab:hover { border-color: var(--color-brass); }
+  .adm-tab[aria-current] { background: var(--color-wall); border-color: var(--color-wall); color: #fff; }
+  .adm-menu { animation: adm-pop 0.18s var(--ease-soft); transform-origin: top right; }
+}
+@keyframes adm-pop { from { opacity: 0; transform: translateY(-6px) scale(0.98); } }

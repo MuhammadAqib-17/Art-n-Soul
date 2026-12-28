@@ -1,0 +1,62 @@
+{
+  "name": "premium-art-store",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --cache --cache-location node_modules/.cache/eslint/",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:live": "tsx scripts/test-live.ts",
+    "assets:fetch": "tsx scripts/fetch-assets.ts",
+    "supabase:check": "tsx scripts/check-supabase.ts",
+    "supabase:seed": "tsx scripts/seed.ts",
+    "admin:create": "tsx scripts/create-admin.ts",
+    "supabase:bundle": "tsx scripts/bundle-sql.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.43.0",
+    "lucide-react": "^0.577.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "resend": "^6.51.2",
+    "server-only": "^0.0.1",
+    "sharp": "0.35.6",
+    "web-push": "^4.0.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/hanken-grotesk": "^5",
+    "@fontsource-variable/ibarra-real-nova": "^5",
+    "@libpg-query/parser": "^18.0.0",
+    "@playwright/test": "^1.60.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/web-push": "^3.6.4",
+    "@types/ws": "^8.18.2",
+    "dotenv": "^17",
+    "eslint": "^9",
+    "eslint-config-next": "^16",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4",
+    "typescript": "^5",
+    "vitest": "^3.2.0",
+    "ws": "^8.23.4"
+  }
+}

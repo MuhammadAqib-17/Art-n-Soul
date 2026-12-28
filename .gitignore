@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Next.js and build output
+.next/
+.next-*/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: never commit these. Only the blank example is shared.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Self-signed localhost key, used only by the browser tests
+!tests/fake-supabase/localhost.key
+
+# Logs
+*.log
+
+# Tests
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+coverage/
+
+# Supabase and Vercel command-line files
+supabase/.temp/
+supabase/.branches/
+.vercel/
+
+# Local backups
+docs/backup/
+
+# Personal editor and tool settings
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini

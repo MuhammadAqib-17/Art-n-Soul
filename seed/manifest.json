@@ -1,0 +1,863 @@
+{
+ "artworks/amaryllis": {
+  "credit": "Charles Demuth (American, 1883–1935), Amaryllis. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1923.2490",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/amaryllis/1.webp",
+    "width": 1178,
+    "height": 1800
+   },
+   {
+    "file": "artworks/amaryllis/2.webp",
+    "width": 994,
+    "height": 1242
+   }
+  ]
+ },
+ "artworks/apple-blossom": {
+  "credit": "Martin Johnson Heade (American, 1819–1904), Apple Blossoms. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1915.687",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/apple-blossom/1.webp",
+    "width": 1537,
+    "height": 1800
+   },
+   {
+    "file": "artworks/apple-blossom/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/basant": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/messy-abstract-NH46TSWFWC",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/basant/1.webp",
+    "width": 960,
+    "height": 1216
+   }
+  ]
+ },
+ "artworks/boats-at-rest": {
+  "credit": "Léon Augustin Lhermitte (French, 1844–1925), Fishing Boats on the Beach at Étretat. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1970.332",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/boats-at-rest/1.webp",
+    "width": 1800,
+    "height": 1018
+   },
+   {
+    "file": "artworks/boats-at-rest/2.webp",
+    "width": 723,
+    "height": 904
+   }
+  ]
+ },
+ "artworks/chestnut-and-pine": {
+  "credit": "David Johnson (American, 1827–1908), Chestnut and Pine. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1969.241",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/chestnut-and-pine/1.webp",
+    "width": 1800,
+    "height": 1146
+   },
+   {
+    "file": "artworks/chestnut-and-pine/2.webp",
+    "width": 814,
+    "height": 1017
+   }
+  ]
+ },
+ "artworks/child-in-white": {
+  "credit": "Henri Fantin-Latour (French, 1836–1904), Marie-Yolande de Fitz-James. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1982.256",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/child-in-white/1.webp",
+    "width": 1501,
+    "height": 1800
+   },
+   {
+    "file": "artworks/child-in-white/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/copper-lake": {
+  "credit": "Sanford Robinson Gifford (American, 1823–1880), A Home in the Wilderness. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1970.162",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/copper-lake/1.webp",
+    "width": 1800,
+    "height": 992
+   },
+   {
+    "file": "artworks/copper-lake/2.webp",
+    "width": 731,
+    "height": 914
+   }
+  ]
+ },
+ "artworks/dreaming-in-flowers": {
+  "credit": "Odilon Redon (French, 1840–1916), Violette Heymann. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1926.1976",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/dreaming-in-flowers/1.webp",
+    "width": 1800,
+    "height": 1401
+   },
+   {
+    "file": "artworks/dreaming-in-flowers/2.webp",
+    "width": 1034,
+    "height": 1292
+   },
+   {
+    "file": "artworks/dreaming-in-flowers/3.webp",
+    "width": 1034,
+    "height": 1292
+   }
+  ]
+ },
+ "artworks/end-of-the-harvest": {
+  "credit": "Charles Angrand (French, 1854–1926), End of the Harvest. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1999.49",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/end-of-the-harvest/1.webp",
+    "width": 1800,
+    "height": 1357
+   },
+   {
+    "file": "artworks/end-of-the-harvest/2.webp",
+    "width": 995,
+    "height": 1244
+   }
+  ]
+ },
+ "artworks/gold-chrysanthemum": {
+  "credit": "Piet Mondrian (Dutch, 1872–1944), Chrysanthemum. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1958.38",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/gold-chrysanthemum/1.webp",
+    "width": 1674,
+    "height": 1800
+   },
+   {
+    "file": "artworks/gold-chrysanthemum/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/grandfather": {
+  "credit": "John Kavanagh (American, 1857–1898), Portrait of an Old Man. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1944.8",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/grandfather/1.webp",
+    "width": 1443,
+    "height": 1800
+   },
+   {
+    "file": "artworks/grandfather/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/last-light": {
+  "credit": "Frederic Edwin Church (American, 1826–1900), Twilight in the Wilderness. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1965.233",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/last-light/1.webp",
+    "width": 1800,
+    "height": 1107
+   },
+   {
+    "file": "artworks/last-light/2.webp",
+    "width": 817,
+    "height": 1021
+   },
+   {
+    "file": "artworks/last-light/3.webp",
+    "width": 817,
+    "height": 1021
+   }
+  ]
+ },
+ "artworks/long-dark-hair": {
+  "credit": "Paul Gauguin (French, 1848–1903), Head of a Tahitian Woman. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1949.439",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/long-dark-hair/1.webp",
+    "width": 1410,
+    "height": 1800
+   },
+   {
+    "file": "artworks/long-dark-hair/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/low-tide": {
+  "credit": "Claude Monet (French, 1840–1926), Low Tide at Pourville, near Dieppe, 1882. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1947.196",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/low-tide/1.webp",
+    "width": 1800,
+    "height": 1313
+   },
+   {
+    "file": "artworks/low-tide/2.webp",
+    "width": 962,
+    "height": 1203
+   },
+   {
+    "file": "artworks/low-tide/3.webp",
+    "width": 962,
+    "height": 1203
+   }
+  ]
+ },
+ "artworks/monsoon-window": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/messy-abstract-IY8KP6RYMV",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/monsoon-window/1.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ },
+ "artworks/moon-over-the-bay": {
+  "credit": "Martin Johnson Heade (American, 1819–1904), Point Judith, Rhode Island. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1970.161",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/moon-over-the-bay/1.webp",
+    "width": 1800,
+    "height": 981
+   },
+   {
+    "file": "artworks/moon-over-the-bay/2.webp",
+    "width": 724,
+    "height": 905
+   }
+  ]
+ },
+ "artworks/morning-market": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/abstract-art-J8HQTPQR4I",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/morning-market/1.webp",
+    "width": 960,
+    "height": 659
+   }
+  ]
+ },
+ "artworks/night-tide": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/dark-abstract-XQESGTCJEV",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/night-tide/1.webp",
+    "width": 960,
+    "height": 653
+   }
+  ]
+ },
+ "artworks/october-hills": {
+  "credit": "John Frederick Kensett (American, 1816–1872), An October Day in the White Mountains. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1967.5",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/october-hills/1.webp",
+    "width": 1800,
+    "height": 1150
+   },
+   {
+    "file": "artworks/october-hills/2.webp",
+    "width": 848,
+    "height": 1060
+   }
+  ]
+ },
+ "artworks/orchid-after-rain": {
+  "credit": "Martin Johnson Heade (American, 1819–1904), Orchid Blossoms. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1915.461",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/orchid-after-rain/1.webp",
+    "width": 1429,
+    "height": 1800
+   },
+   {
+    "file": "artworks/orchid-after-rain/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/out-of-the-mist": {
+  "credit": "Eugène Carrière (French, 1849–1906), Madame Case. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1967.126",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/out-of-the-mist/1.webp",
+    "width": 1483,
+    "height": 1800
+   },
+   {
+    "file": "artworks/out-of-the-mist/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/paper-boats": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/abstract-painting-Z4U5HRHBUA",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/paper-boats/1.webp",
+    "width": 960,
+    "height": 685
+   }
+  ]
+ },
+ "artworks/plain-gaze": {
+  "credit": "Edgar Degas (French, 1834–1917), Victoria Dubourg. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1951.483",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/plain-gaze/1.webp",
+    "width": 1248,
+    "height": 1800
+   },
+   {
+    "file": "artworks/plain-gaze/2.webp",
+    "width": 1041,
+    "height": 1301
+   }
+  ]
+ },
+ "artworks/red-earth-green-water": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/colorful-art-HAGFBT3KXX",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/red-earth-green-water/1.webp",
+    "width": 960,
+    "height": 703
+   }
+  ]
+ },
+ "artworks/river-bend-at-noon": {
+  "credit": "Armand Guillaumin (French, 1841–1927), The Banks of the Marne at Charenton. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1963.573",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/river-bend-at-noon/1.webp",
+    "width": 1800,
+    "height": 1440
+   },
+   {
+    "file": "artworks/river-bend-at-noon/2.webp",
+    "width": 1062,
+    "height": 1327
+   }
+  ]
+ },
+ "artworks/roses-in-a-green-vase": {
+  "credit": "Pierre-Auguste Renoir (French, 1841–1919), Roses in a Vase. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1941.14",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/roses-in-a-green-vase/1.webp",
+    "width": 1800,
+    "height": 1295
+   },
+   {
+    "file": "artworks/roses-in-a-green-vase/2.webp",
+    "width": 955,
+    "height": 1194
+   },
+   {
+    "file": "artworks/roses-in-a-green-vase/3.webp",
+    "width": 955,
+    "height": 1194
+   }
+  ]
+ },
+ "artworks/spring-flowers-at-the-wall": {
+  "credit": "Claude Monet (French, 1840–1926), Spring Flowers. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1953.155",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/spring-flowers-at-the-wall/1.webp",
+    "width": 1360,
+    "height": 1800
+   },
+   {
+    "file": "artworks/spring-flowers-at-the-wall/2.webp",
+    "width": 1120,
+    "height": 1400
+   },
+   {
+    "file": "artworks/spring-flowers-at-the-wall/3.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/study-in-grey": {
+  "credit": "Edmond François Aman-Jean (French, 1858–1936), Portrait of a Woman. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1972.120",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/study-in-grey/1.webp",
+    "width": 1800,
+    "height": 1696
+   },
+   {
+    "file": "artworks/study-in-grey/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/sunny-autumn-day": {
+  "credit": "George Inness (American, 1825–1894), Sunny Autumn Day. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1956.578",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/sunny-autumn-day/1.webp",
+    "width": 1800,
+    "height": 1353
+   },
+   {
+    "file": "artworks/sunny-autumn-day/2.webp",
+    "width": 998,
+    "height": 1247
+   }
+  ]
+ },
+ "artworks/terraced-fields": {
+  "credit": "Jan Verkade (Dutch, 1868–1946), Breton Landscape. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/2020.117",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/terraced-fields/1.webp",
+    "width": 1477,
+    "height": 1800
+   },
+   {
+    "file": "artworks/terraced-fields/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/the-blue-feather": {
+  "credit": "William J. Edmondson (American, 1868–1966), The Blue Feather. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1917.400",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/the-blue-feather/1.webp",
+    "width": 1800,
+    "height": 1677
+   },
+   {
+    "file": "artworks/the-blue-feather/2.webp",
+    "width": 1120,
+    "height": 1400
+   },
+   {
+    "file": "artworks/the-blue-feather/3.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/the-pink-cloud": {
+  "credit": "Henri-Edmond Cross (French, 1856–1910), The Pink Cloud. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/2020.106",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/the-pink-cloud/1.webp",
+    "width": 1800,
+    "height": 1595
+   },
+   {
+    "file": "artworks/the-pink-cloud/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/the-still-pond": {
+  "credit": "Jean Baptiste Camille Corot (French, 1796–1875), Pond at Ville-d'Avray. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1944.80",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/the-still-pond/1.webp",
+    "width": 1800,
+    "height": 1039
+   },
+   {
+    "file": "artworks/the-still-pond/2.webp",
+    "width": 762,
+    "height": 952
+   }
+  ]
+ },
+ "artworks/three-quarter-light": {
+  "credit": "Adolph von Menzel (German, 1815–1905), Bust of a Woman, Seen from Behind. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1994.103",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/three-quarter-light/1.webp",
+    "width": 1220,
+    "height": 1800
+   },
+   {
+    "file": "artworks/three-quarter-light/2.webp",
+    "width": 1029,
+    "height": 1286
+   }
+  ]
+ },
+ "artworks/two-poplars-in-wind": {
+  "credit": "Vincent van Gogh (Dutch, 1853–1890), Two Poplars in the Alpilles near Saint-Rémy. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1958.32",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/two-poplars-in-wind/1.webp",
+    "width": 1335,
+    "height": 1800
+   },
+   {
+    "file": "artworks/two-poplars-in-wind/2.webp",
+    "width": 1120,
+    "height": 1400
+   },
+   {
+    "file": "artworks/two-poplars-in-wind/3.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/undertow": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/blue-abstract-Z9CLCWFKBH",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/undertow/1.webp",
+    "width": 960,
+    "height": 699
+   }
+  ]
+ },
+ "artworks/vale-of-kashmir": {
+  "credit": "Robert S. Duncanson (American, 1821–1872), Vale of Kashmir. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/2014.12",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/vale-of-kashmir/1.webp",
+    "width": 1800,
+    "height": 963
+   },
+   {
+    "file": "artworks/vale-of-kashmir/2.webp",
+    "width": 710,
+    "height": 888
+   },
+   {
+    "file": "artworks/vale-of-kashmir/3.webp",
+    "width": 710,
+    "height": 888
+   }
+  ]
+ },
+ "artworks/vase-in-amber-light": {
+  "credit": "Odilon Redon (French, 1840–1916), Vase of Flowers. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1935.233",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/vase-in-amber-light/1.webp",
+    "width": 1312,
+    "height": 1800
+   },
+   {
+    "file": "artworks/vase-in-amber-light/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/white-dress-under-pines": {
+  "credit": "Edmund C. Tarbell (American, 1862–1938), On Bos'n's Hill. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1992.398",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/white-dress-under-pines/1.webp",
+    "width": 1317,
+    "height": 1800
+   },
+   {
+    "file": "artworks/white-dress-under-pines/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/wind-in-the-poplars": {
+  "credit": "Auguste Allongé (French, 1833–1898), Gust of Wind on the Poplars. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/2023.112",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/wind-in-the-poplars/1.webp",
+    "width": 1800,
+    "height": 917
+   },
+   {
+    "file": "artworks/wind-in-the-poplars/2.webp",
+    "width": 651,
+    "height": 814
+   }
+  ]
+ },
+ "artworks/winter-sky": {
+  "credit": "George Inness (American, 1825–1894), A Winter Sky. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1927.388",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/winter-sky/1.webp",
+    "width": 1800,
+    "height": 1299
+   },
+   {
+    "file": "artworks/winter-sky/2.webp",
+    "width": 958,
+    "height": 1197
+   }
+  ]
+ },
+ "artworks/woman-with-a-pendant": {
+  "credit": "Amedeo Modigliani (Italian, 1884–1920), Portrait of a Woman. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1951.358",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/woman-with-a-pendant/1.webp",
+    "width": 1324,
+    "height": 1800
+   },
+   {
+    "file": "artworks/woman-with-a-pendant/2.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "artworks/yellow-room": {
+  "credit": "William Merritt Chase (American, 1849–1916), Portrait of Dora Wheeler. The Cleveland Museum of Art",
+  "sourceUrl": "https://clevelandart.org/art/1921.1239",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "artworks/yellow-room/1.webp",
+    "width": 1800,
+    "height": 1721
+   },
+   {
+    "file": "artworks/yellow-room/2.webp",
+    "width": 1120,
+    "height": 1400
+   },
+   {
+    "file": "artworks/yellow-room/3.webp",
+    "width": 1120,
+    "height": 1400
+   }
+  ]
+ },
+ "gallery/at-the-easel": {
+  "credit": "Photograph by Burst, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/studio-woman-ZAJ8B3VGGD",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/at-the-easel.webp",
+    "width": 960,
+    "height": 540
+   }
+  ]
+ },
+ "gallery/building-texture": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/art-paint-CY0LQ3KEQ3",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/building-texture.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ },
+ "gallery/desk-from-above": {
+  "credit": "Photograph by Burst, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/paint-supplies-TCHBOFXNQ1",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/desk-from-above.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ },
+ "gallery/first-wash": {
+  "credit": "Photograph by Bench Accounting, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/painting-painter-BEWOYG4VRW",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/first-wash.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ },
+ "gallery/framed-room": {
+  "credit": "Photograph by Flaunter .com, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/house-interior-PQK21GNW3L",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/framed-room.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ },
+ "gallery/mixing-colour": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/paint-supplies-0BDFNIEMFZ",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/mixing-colour.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ },
+ "gallery/studio-focus": {
+  "credit": "Photograph by Burst, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/focus-studio-TO1A2BRB6H",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/studio-focus.webp",
+    "width": 960,
+    "height": 540
+   }
+  ]
+ },
+ "gallery/studio-window": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/studio-artist-PSEKRQ0TOP",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/studio-window.webp",
+    "width": 960,
+    "height": 1440
+   }
+  ]
+ },
+ "gallery/watercolour-pans": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/paint-color-TTEHLKLNAP",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/watercolour-pans.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ },
+ "gallery/worn-brushes": {
+  "credit": "Photograph by Steve Johnson, StockSnap",
+  "sourceUrl": "https://stocksnap.io/photo/collection-artist-TUGU9ISH84",
+  "license": "CC0 1.0",
+  "files": [
+   {
+    "file": "gallery/worn-brushes.webp",
+    "width": 960,
+    "height": 640
+   }
+  ]
+ }
+}
