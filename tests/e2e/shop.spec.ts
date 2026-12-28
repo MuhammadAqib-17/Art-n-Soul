@@ -136,7 +136,7 @@ test.describe("missing pages", () => {
 
 test("SEO: metadata, structured data, sitemap and robots", async ({ page, request }) => {
   await page.goto("/artwork/low-tide");
-  await expect(page).toHaveTitle("Low Tide | Noor Atelier");
+  await expect(page).toHaveTitle("Low Tide | Art n Soul");
   expect(await page.locator('link[rel="canonical"]').getAttribute("href")).toMatch(/\/artwork\/low-tide$/);
   expect(await page.locator('meta[property="og:image"]').first().getAttribute("content")).toContain("/low-tide/");
   const data = (await page.locator('script[type="application/ld+json"]').allTextContents()).map((t) => JSON.parse(t) as { "@type": unknown });

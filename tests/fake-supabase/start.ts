@@ -9,13 +9,13 @@ const API = Number(process.env.E2E_API_PORT ?? 54390), SITE = Number(process.env
 const node = process.execPath, email = process.env.E2E_EMAIL ?? "on", push = process.env.E2E_PUSH ?? "on";
 const env = {
   ...process.env, NEXT_PUBLIC_SUPABASE_URL: `http://127.0.0.1:${API}`, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: PUBLISHABLE, SUPABASE_SECRET_KEY: SECRET,
-  NEXT_PUBLIC_SITE_URL: `http://localhost:${SITE}`, NEXT_PUBLIC_BRAND_NAME: "Noor Atelier", NEXT_PUBLIC_BRAND_TAGLINE: "Art Made With Soul", NEXT_PUBLIC_CURRENCY: "PKR", NEXT_PUBLIC_WHATSAPP_NUMBER: "920000000000",
+  NEXT_PUBLIC_SITE_URL: `http://localhost:${SITE}`, NEXT_PUBLIC_BRAND_NAME: "Art n Soul", NEXT_PUBLIC_BRAND_TAGLINE: "Art Made With Soul", NEXT_PUBLIC_CURRENCY: "PKR", NEXT_PUBLIC_WHATSAPP_NUMBER: "920000000000",
   NEXT_PUBLIC_CONTACT_EMAIL: "", NEXT_PUBLIC_INSTAGRAM_URL: "", NEXT_PUBLIC_TIKTOK_URL: "", NEXT_PUBLIC_FACEBOOK_URL: "", NEXT_PUBLIC_BUSINESS_LOCATION: "", NEXT_PUBLIC_LOGO_URL: "",
   NEXT_PUBLIC_SUPABASE_ARTWORK_BUCKET: "artwork-images", NEXT_PUBLIC_SUPABASE_MEDIA_BUCKET: "website-media", SUPABASE_COMMISSION_BUCKET: "commission-references", NEXT_DIST_DIR: process.env.E2E_DEV ? ".next-e2e-dev" : ".next-e2e",
   // The fake also answers for Resend and for a browser's push service. These keys belong to nothing.
   RESEND_BASE_URL: `http://127.0.0.1:${API}/resend`, // E2E_EMAIL and E2E_PUSH: "on" (usual), "off" (switched off, no keys) or "no-keys" (switched on, no keys).
   RESEND_EMAIL_ENABLED: String(email !== "off"), SHOW_MOCK_PRODUCTS: process.env.E2E_MOCK === "on" ? "true" : "false", PUSH_NOTIFICATIONS_ENABLED: String(push !== "off"),
-  ...(email === "on" ? { RESEND_API_KEY: "re_test_not_a_real_key", RESEND_FROM_EMAIL: "Noor Atelier <orders@example.test>", ADMIN_NOTIFICATION_EMAIL: "studio@example.test" } : { RESEND_API_KEY: "", RESEND_FROM_EMAIL: "", ADMIN_NOTIFICATION_EMAIL: "" }),
+  ...(email === "on" ? { RESEND_API_KEY: "re_test_not_a_real_key", RESEND_FROM_EMAIL: "Art n Soul <orders@example.test>", ADMIN_NOTIFICATION_EMAIL: "studio@example.test" } : { RESEND_API_KEY: "", RESEND_FROM_EMAIL: "", ADMIN_NOTIFICATION_EMAIL: "" }),
   ...(push === "on" ? { NEXT_PUBLIC_VAPID_PUBLIC_KEY: "BDfBdfxwHkcJyUNyMwp7fC3JQp2viz9zHYQD3_XMsJYJi1T2WsomKwe0TzQetr1JUopyWeftyshyMHEJz2wB4us", VAPID_PRIVATE_KEY: "xDCk_cPiQ6d92d5coPRAT4PhL05NJnvuXy9hD94Doxg", VAPID_SUBJECT: "mailto:test@example.test" } : { NEXT_PUBLIC_VAPID_PUBLIC_KEY: "", VAPID_PRIVATE_KEY: "", VAPID_SUBJECT: "" }),
   NODE_EXTRA_CA_CERTS: path.resolve("tests/fake-supabase/localhost.crt"),
 };

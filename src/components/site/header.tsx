@@ -65,7 +65,7 @@ export function Header({ notices, contact, categories, collections, visitor }: P
       <NoticeBar notices={notices} />
       <header className={clsx("hm-bar sticky top-0 z-40 print:hidden", scrolled && "hm-bar-on")}>
         <div className="hm-shell flex h-16 items-center justify-between gap-3 lg:h-[4.5rem]">
-          <Logo />
+          <Logo eager />
           <nav aria-label="Main" className="hidden items-center gap-5 lg:flex xl:gap-7">
             <Menubox id="shop-menu" label="Shop" href="/shop" active={within(pathname, "/shop", "/categories", "/artwork", "/offers")} wide={categories.length > 0}>
               {categories.length > 0 && <Tiles base="/categories" items={categories} />}

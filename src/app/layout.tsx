@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { brand } from "@/config/brand";
+import { brand, logos } from "@/config/brand";
 import "./globals.css";
 
 const display = localFont({ variable: "--font-source-serif", display: "swap", src: "../fonts/source-serif-4-latin-opsz-wght.woff2", weight: "200 900" });
@@ -10,12 +10,14 @@ const sans = localFont({ variable: "--font-hanken", display: "swap", src: "../fo
 
 const description = "Original oil and acrylic paintings, drawings, portraits and custom commissions, made by hand and sold directly by the artist in Pakistan.";
 
+const { share } = logos;
+
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
   title: { default: `${brand.name} | Original paintings and commissions`, template: `%s | ${brand.name}` },
   description,
   applicationName: brand.name,
-  openGraph: { type: "website", siteName: brand.name, locale: "en_PK", title: brand.name, description },
+  openGraph: { type: "website", siteName: brand.name, locale: "en_PK", title: brand.name, description, images: [{ ...share, url: share.src, alt: brand.name }] },
   twitter: { card: "summary_large_image" },
 };
 export const viewport: Viewport = { themeColor: "#0c3325" };

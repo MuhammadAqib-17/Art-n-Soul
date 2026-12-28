@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { SettingsForm } from "@/components/admin/settings-form";
 import { AdminHeader, Panel } from "@/components/admin/ui";
+import { LogoPicture } from "@/components/site/logo";
 import { brand, envContact } from "@/config/brand";
 import { requireAdmin } from "@/lib/auth";
 import { getStoredSettings } from "@/services/admin";
@@ -13,7 +15,8 @@ const parts = [["contact", "Contact"], ["announcement", "Announcement"], ["words
 export default async function SettingsPage() {
   await requireAdmin();
   const settings = mergeSettings(await getStoredSettings());
-  const identity = [["Brand name", brand.name], ["Tagline", brand.tagline || "Not set"], ["Logo", brand.logoUrl || "Text logo"], ["Currency", brand.currency], ["Website address", brand.siteUrl]];
+  const preview = <span className="flex flex-wrap gap-2.5"><span className="rounded-xl border border-line bg-paper px-4 py-2.5"><LogoPicture className="h-10" /></span><span className="rounded-xl bg-wall-deep px-4 py-2.5"><LogoPicture on="dark" className="h-10" alt="" /></span></span>;
+  const identity: [string, ReactNode][] = [["Brand name", brand.name], ["Tagline", brand.tagline || "Not set"], ["Logo", preview], ["Currency", brand.currency], ["Website address", brand.siteUrl]];
   return (
     <>
       <AdminHeader title="Settings" text="Contact details, words and policies for the whole website." />

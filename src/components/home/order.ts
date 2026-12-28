@@ -5,6 +5,8 @@ export type HomeKey = SectionKey | "popular" | "steps" | "faq";
 export type HomeSection = { key: HomeKey; heading: string; body: string };
 
 const designed: SectionKey[] = ["collections", "featured", "categories", "new_arrivals", "promo", "offers", "custom", "artist", "gallery", "closeup", "services", "social", "contact"];
+/** Finished sections that the homepage leaves out for now. Take a key off this list to bring its section back. */
+export const leftOut: HomeKey[] = ["offers", "popular"];
 /** [added section, the section it follows] */
 const added: [HomeKey, SectionKey][] = [["popular", "offers"], ["steps", "custom"], ["faq", "services"]];
 
@@ -22,5 +24,5 @@ export function arrange(sections: Section[]): HomeSection[] {
     if (at >= 0) list.splice(at + 1, 0, { key, heading: "", body: "" });
     else if (key !== "popular") list.push({ key, heading: "", body: "" });
   }
-  return list;
+  return list.filter((s) => !leftOut.includes(s.key));
 }

@@ -24,6 +24,8 @@ An online store for one artist: cash-on-delivery orders, custom artwork requests
 | `src/services/catalogue.ts` | Chooses between `catalogue-live.ts` (Supabase) and `mock-catalogue.ts` (built from `seed`) |
 | `src/app/globals.css` | Colour, shadow and size tokens, and shared pieces such as `panel` and `field` |
 | `src/components/site/store.css`, `components/admin/admin.css` | Styles of the store (`hm-`) and of the dashboard (`adm-`) |
+| `src/components/site/logo.tsx` | The only component that shows the logo. `on` names the background: `light` or `dark` |
+| `src/components/home/order.ts` | Homepage section order, and the sections left out for now |
 | `src/components/ui`, `components/shop/artwork-card.tsx` | Shared components. There is one artwork card |
 | `src/proxy.ts` | Refreshes the session cookie. Not an authorisation layer |
 | `src/services` | All reads, prices, orders, email, push |
@@ -32,7 +34,7 @@ An online store for one artist: cash-on-delivery orders, custom artwork requests
 | `src/services/email.ts`, `email-templates.ts` | The only caller of Resend, and the words of every email |
 | `src/services/events.ts` | Emails, pushes and housekeeping, run after the response |
 | `src/validations` | Zod schemas shared by browser and server |
-| `src/config/brand.ts` | The only place that reads the brand from the environment |
+| `src/config/brand.ts` | The only place that reads the brand from the environment, and the list of logo files in `public/brand` |
 | `src/config/channels.ts` | The only place that reads the email and push switches and keys |
 | `src/config/statuses.ts` | Status names and next steps. Migration 3 enforces the same steps: change both |
 | `src/lib/supabase` | `server` (as the visitor), `client` (browser), `admin` (secret key) |

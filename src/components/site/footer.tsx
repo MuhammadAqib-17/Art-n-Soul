@@ -47,7 +47,8 @@ export function Footer({ categories, collections, settings: { contact, delivery 
         <Rise>
           <div className="grid gap-x-8 pt-8 md:grid-cols-3 md:gap-y-10 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1fr] lg:pt-11">
             <div className="max-md:pb-6 md:col-span-3 lg:col-span-1 lg:pr-6">
-              <Logo light />
+              <Logo kind="main" on="dark" />
+              {brand.tagline && <p className="mt-3 text-xs uppercase tracking-[0.16em] text-[#e6c88f]">{brand.tagline}</p>}
               <p className="mt-4 max-w-[38ch] text-[0.9375rem] text-white/80">Original paintings, drawings and commissions from one artist’s studio in Pakistan.</p>
               <ul className="mt-3 text-[0.9375rem]">
                 {chat && <li><a href={chat} target="_blank" rel="noreferrer" className="hm-foot-link gap-2.5"><WhatsAppIcon className="size-4.5 text-glow" />+{contact.whatsapp}</a></li>}

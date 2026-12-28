@@ -3,6 +3,7 @@ import { getFeaturedArtworks } from "@/services/catalogue";
 import { load } from "@/services/public-client";
 import { ArtFrame } from "../shop/art-frame";
 import { Stroke } from "../ui/motion";
+import { LogoPicture } from "./logo";
 
 /** Two halves: the form, and one painting under a picture light. */
 export async function AuthShell({ title, intro, art = 0, children }: { title: string; intro: React.ReactNode; art?: number; children: React.ReactNode }) {
@@ -19,7 +20,7 @@ export async function AuthShell({ title, intro, art = 0, children }: { title: st
           <span aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_38%,rgb(226_183_101/0.3),transparent_60%)]" />
           {artwork?.images[0] ? (
             <><div className="relative h-[21rem] w-full animate-[picture-lit_1.6s_var(--ease-soft)_both]"><ArtFrame image={artwork.images[0]} sizes="34vw" priority /></div><p className="relative font-display text-lg font-semibold">{artwork.title}</p></>
-          ) : <p className="hm-script relative text-[3rem] !leading-none !text-[#ecc987]">{brand.tagline || brand.name}</p>}
+          ) : <><LogoPicture kind="main" on="dark" className="relative h-44" />{brand.tagline && <p className="hm-script relative text-[3rem] !leading-none !text-[#ecc987]">{brand.tagline}</p>}</>}
         </div>
       </div>
     </div>

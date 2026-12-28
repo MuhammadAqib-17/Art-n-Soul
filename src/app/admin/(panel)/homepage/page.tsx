@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ResourceManager, type Field } from "@/components/admin/resource-manager";
+import { leftOut } from "@/components/home/order";
 import { AdminHeader, Panel } from "@/components/admin/ui";
 import { requireAdmin } from "@/lib/auth";
 import { listResource } from "@/services/admin";
@@ -24,7 +25,7 @@ export default async function HomepagePage() {
   return (
     <>
       <AdminHeader title="Homepage" text="Choose which sections appear, their order and their words. A section with nothing to show, such as offers when there are none, hides itself." />
-      <ResourceManager kind="homepage_sections" one="section" many="sections. Run supabase/seed.sql to add them" canAdd={false} canDelete={false} fields={fields} rows={rows.map((s) => ({ id: s.key, title: sectionLabels[s.key as SectionKey] ?? s.key, note: `Position ${s.position}${s.heading ? `, “${s.heading}”` : ""}`, status: s.is_visible ? { text: "Shown", tone: "on" } : { text: "Hidden", tone: "off" }, values: { ...s } }))} />
+      <ResourceManager kind="homepage_sections" one="section" many="sections. Run supabase/seed.sql to add them" canAdd={false} canDelete={false} fields={fields} rows={rows.map((s) => ({ id: s.key, title: sectionLabels[s.key as SectionKey] ?? s.key, note: `Position ${s.position}${s.heading ? `, “${s.heading}”` : ""}`, status: leftOut.includes(s.key as SectionKey) ? { text: "Left out of the page design", tone: "off" } : s.is_visible ? { text: "Shown", tone: "on" } : { text: "Hidden", tone: "off" }, values: { ...s } }))} />
       <Panel title="Set in other places" className="mt-5"><ul className="adm-list">{elsewhere.map(([href, label]) => <li key={href}><Link href={href!} className="flex min-h-12 items-center justify-between gap-4 px-5 py-2.5 hover:text-brass">{label}<ArrowRight className="size-4 shrink-0 text-brass" aria-hidden /></Link></li>)}</ul></Panel>
     </>
   );

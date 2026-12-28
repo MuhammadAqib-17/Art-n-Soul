@@ -13,7 +13,7 @@ import { NotificationBell, useLiveUpdates } from "./notifications";
 import { AppRuntime, forgetDevice, OfflineNotice } from "./pwa";
 import { DashboardSearch } from "./search";
 
-type Props = { logo: ReactNode; mark: string; name: string; email: string; isAdmin: boolean; narrow: boolean; samples: boolean; badges: Record<BadgeKey, number>; notifications: AdminNotification[]; unread: number; sound: boolean; children: ReactNode };
+type Props = { logo: ReactNode; mark: ReactNode; name: string; email: string; isAdmin: boolean; narrow: boolean; samples: boolean; badges: Record<BadgeKey, number>; notifications: AdminNotification[]; unread: number; sound: boolean; children: ReactNode };
 const Count = ({ n }: { n: number }) => (n > 0 ? <span className="rounded-full bg-glow px-2 text-xs font-bold leading-5 text-wall-deep">{n}<span className="sr-only"> waiting</span></span> : null);
 /** This device stops receiving alerts before the session ends. */
 const signOut = async () => { await forgetDevice(); await logout(); };
@@ -37,7 +37,7 @@ export function AdminShell({ logo, mark, name, email, isAdmin, narrow, samples, 
   const menu = (small: boolean) => (
     <div className="on-wall flex h-full flex-col bg-linear-180 from-[#114230] to-wall-deep text-white">
       <div className={clsx("flex h-16 shrink-0 items-center border-b border-white/12", small ? "justify-center" : "px-4")}>
-        {small ? <Link href="/admin" aria-label="Dashboard home" className="grid size-11 place-items-center rounded-xl bg-glow font-display text-xl font-semibold text-wall-deep">{mark}</Link> : <div className="min-w-0 pr-10 lg:pr-0">{logo}</div>}
+        {small ? <Link href="/admin" aria-label="Dashboard home" className="grid size-11 place-items-center rounded-xl">{mark}</Link> : <div className="min-w-0 pr-10 lg:pr-0">{logo}</div>}
       </div>
       <nav aria-label="Dashboard" className="no-scrollbar flex-1 overflow-y-auto px-2.5 py-3" onClick={(e) => { if ((e.target as HTMLElement).closest("a")) setOpen(false); }}>
         {groups.map((group) => {

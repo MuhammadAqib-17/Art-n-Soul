@@ -44,7 +44,7 @@ Open **API Keys > Create API key**. Choose **Sending access** if you only need s
 ```
 RESEND_EMAIL_ENABLED=true
 RESEND_API_KEY="re_..."
-RESEND_FROM_EMAIL="Noor Atelier <orders@yourstore.com>"
+RESEND_FROM_EMAIL="Art n Soul <orders@yourstore.com>"
 ADMIN_NOTIFICATION_EMAIL="you@example.com"
 ```
 
@@ -69,7 +69,7 @@ Confirmation and password emails come from Supabase, not from the store. Supabas
 | Field | Value |
 | --- | --- |
 | Sender email | An address on your verified domain, such as `hello@yourstore.com` |
-| Sender name | Your store's name |
+| Sender name | `Art n Soul` |
 | Host | `smtp.resend.com` |
 | Port | `465` |
 | Username | `resend` |
@@ -93,7 +93,7 @@ Confirmation and password emails come from Supabase, not from the store. Supabas
 
 Customers only get email if they gave an address. You can switch the emails to you and to customers on and off in **Dashboard > Settings**.
 
-The name, tagline, logo and website address come from the brand settings in the environment file. An SVG logo is replaced by the store's name, because many email programs cannot show SVG.
+The name, tagline and website address come from the brand settings in the environment file. The logo is `public/brand/logo-email.png`. Email programs load it from your website, so it only appears once `NEXT_PUBLIC_SITE_URL` is your real https address. Until then they show the store's name.
 
 ## When an email fails
 

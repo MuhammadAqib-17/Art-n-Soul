@@ -10,6 +10,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Pagination } from "@/components/ui/pagination";
 import { getCollections, listArtworks } from "@/services/catalogue";
 import { load } from "@/services/public-client";
+import { brand, logos } from "@/config/brand";
 import { parseFilters } from "@/lib/shop-filters";
 
 type Props = PageProps<"/collections/[slug]">;
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const result = await load(() => find(slug));
   const c = result.ok ? result.data : undefined;
   if (!c) return { title: "Collection" };
-  return { title: c.name, description: c.description || c.subtitle, alternates: { canonical: `/collections/${slug}` }, openGraph: { title: c.name, description: c.subtitle, url: `/collections/${slug}`, images: c.imageUrl ? [c.imageUrl] : [] } };
+  return { title: c.name, description: c.description || c.subtitle, alternates: { canonical: `/collections/${slug}` }, openGraph: { type: "website", siteName: brand.name, title: c.name, description: c.subtitle, url: `/collections/${slug}`, images: [c.imageUrl || logos.share.src] } };
 }
 
 export default async function CollectionPage({ params, searchParams }: Props) {

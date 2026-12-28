@@ -18,7 +18,7 @@ import { CustomCta } from "@/components/site/custom-cta";
 import { Price } from "@/components/shop/price";
 import { Cta } from "@/components/ui/cta";
 import { Rise, Title } from "@/components/ui/motion";
-import { brand } from "@/config/brand";
+import { brand, logos } from "@/config/brand";
 import { showMockProducts } from "@/config/data-source";
 import { getArtwork, getRelatedArtworks } from "@/services/catalogue";
 import { load } from "@/services/public-client";
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const image = art.images[0];
   return {
     title: art.seoTitle || art.title, description: art.seoDescription || description, alternates: { canonical: `/artwork/${art.slug}` },
-    openGraph: { type: "website", title: art.title, description, url: `/artwork/${art.slug}`, images: image ? [{ url: image.url, width: image.width, height: image.height, alt: image.alt }] : [] },
+    openGraph: { type: "website", siteName: brand.name, title: art.title, description, url: `/artwork/${art.slug}`, images: image ? [{ url: image.url, width: image.width, height: image.height, alt: image.alt }] : [logos.share.src] },
   };
 }
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PrintButton } from "@/components/admin/print-button";
+import { LogoPicture } from "@/components/site/logo";
 import { brand } from "@/config/brand";
 import { paymentLabels } from "@/config/statuses";
 import { requireStaff } from "@/lib/auth";
@@ -20,7 +21,7 @@ export default async function InvoicePage({ params }: PageProps<"/admin/orders/[
     <main className="mx-auto max-w-3xl bg-white px-6 py-8 text-[0.9375rem] sm:my-8 sm:rounded-2xl sm:px-12 sm:py-10 sm:shadow-panel print:m-0 print:max-w-none print:p-0 print:shadow-none">
       <PrintButton />
       <header className="flex flex-wrap items-start justify-between gap-6 border-b-2 border-gold pb-6">
-        <div><p className="font-display text-3xl font-semibold text-wall">{brand.name}</p><p className="mt-1 text-umber">{[contact.location, contact.whatsapp && `+${contact.whatsapp}`, contact.email].filter(Boolean).join(", ")}</p></div>
+        <div><LogoPicture kind="main" eager className="h-24" /><p className="mt-2 text-umber">{[contact.location, contact.whatsapp && `+${contact.whatsapp}`, contact.email].filter(Boolean).join(", ")}</p></div>
         <div className="text-right"><h1 className="text-2xl">Invoice</h1><p>{order.order_number}</p><p className="text-umber">{formatDate(order.created_at)}</p></div>
       </header>
       <section className="grid gap-6 py-6 sm:grid-cols-2 print:grid-cols-2">

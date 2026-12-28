@@ -1,4 +1,4 @@
-import { brand } from "@/config/brand";
+import { absolute, brand, logos } from "@/config/brand";
 import { formatDate, formatPrice, whatsappLink } from "@/lib/format";
 import type { Tables } from "@/types/database";
 
@@ -22,7 +22,7 @@ export type OrderData = Pick<Tables<"orders">,
 export type RequestData = Pick<Tables<"custom_requests">, "id" | "reference" | "full_name" | "phone" | "email" | "artwork_type" | "artwork_title" | "description" | "dimensions" | "medium" | "budget" | "needed_by">;
 export type EnquiryData = Pick<Tables<"contact_enquiries">, "full_name" | "phone" | "email" | "subject" | "message">;
 
-const page = (path: string) => `${brand.siteUrl}${path}`;
+const page = absolute;
 const filled = (rows: [string, string][]) => rows.filter(([, value]) => value);
 
 /** Null when the customer gave no email address. */
@@ -69,15 +69,13 @@ export const testEmailContent = (to: string): Content => ({ to, subject: `Test e
 // ---------------------------------------------------------------- Layout
 const esc = (value: string) => value.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const lines = (value: string) => esc(value).replaceAll("\n", "<br>");
-const color = { paper: "#f6f1e7", linen: "#ebe3d4", line: "#d8cdb9", ink: "#23201b", umber: "#5f5548", brass: "#7d5c25", glow: "#d3b47a", wall: "#2a3833" };
+const color = { paper: "#f6f1e7", linen: "#ebe3d4", line: "#d8cdb9", ink: "#23201b", umber: "#5f5548", brass: "#7d5c25", glow: "#d3b47a", wall: "#0f3d2b" };
 const serif = "Georgia,'Times New Roman',serif";
 
 /** The same logo as the website. Email programs do not show SVG, so an SVG logo falls back to the name. */
 function logo() {
-  if (brand.logoUrl && !/\.svg($|\?)/i.test(brand.logoUrl)) {
-    const src = brand.logoUrl.startsWith("/") ? page(brand.logoUrl) : brand.logoUrl;
-    return `<img src="${esc(src)}" alt="${esc(brand.name)}" height="36" style="display:block;height:36px;width:auto;max-width:220px;border:0;color:${color.paper};font:italic 24px ${serif}">`;
-  }
+  const { src } = logos.email, height = brand.logoUrl ? 36 : 85;
+  if (!/\.svg($|\?)/i.test(src)) return `<img src="${esc(absolute(src))}" alt="${esc(brand.name)}" height="${height}" style="display:block;height:${height}px;width:auto;max-width:220px;border:0;color:${color.paper};font:italic 24px ${serif}">`;
   const [first = "", ...rest] = brand.name.split(" ");
   return `<span style="font-family:${serif};font-style:italic;font-size:27px;color:${color.paper}">${esc(first)}</span>${rest.length ? `<span style="font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:${color.paper}">&nbsp; ${esc(rest.join(" "))}</span>` : ""}`;
 }

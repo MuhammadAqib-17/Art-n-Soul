@@ -9,6 +9,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Pagination } from "@/components/ui/pagination";
 import { getCategories, listArtworks } from "@/services/catalogue";
 import { load } from "@/services/public-client";
+import { brand, logos } from "@/config/brand";
 import { filtersToQuery, parseFilters, sortOptions } from "@/lib/shop-filters";
 
 type Props = PageProps<"/categories/[slug]">;
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = result.ok ? result.data : undefined;
   if (!c) return { title: "Category" };
   const description = `${c.description} Prices, sizes and close-up photographs on every piece.`.trim();
-  return { title: c.name, description, alternates: { canonical: `/categories/${slug}` }, openGraph: { title: c.name, description, url: `/categories/${slug}`, images: c.imageUrl ? [c.imageUrl] : [] } };
+  return { title: c.name, description, alternates: { canonical: `/categories/${slug}` }, openGraph: { type: "website", siteName: brand.name, title: c.name, description, url: `/categories/${slug}`, images: [c.imageUrl || logos.share.src] } };
 }
 
 export default async function CategoryPage({ params, searchParams }: Props) {

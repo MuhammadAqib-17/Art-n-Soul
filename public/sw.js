@@ -1,6 +1,6 @@
 /*
  * Service worker for the dashboard only (scope /admin).
- * It stores one plain "you are offline" page and the icon. It never stores
+ * It stores one plain "you are offline" page. It never stores
  * dashboard pages, customer details, private images or API answers.
  */
 const CACHE = "admin-shell-v1";
@@ -21,7 +21,7 @@ self.addEventListener("push", (event) => {
   let data = {};
   try { data = event.data.json(); } catch { /* an empty push still shows something */ }
   event.waitUntil(self.registration.showNotification(data.title || "News from the store", {
-    body: data.body || "", tag: data.tag || "store", icon: "/admin/icon/192", badge: "/admin/icon/192", data: { href: data.href || "/admin" },
+    body: data.body || "", tag: data.tag || "store", icon: "/brand/app-192.png", badge: "/brand/badge-96.png", data: { href: data.href || "/admin" },
   }));
 });
 

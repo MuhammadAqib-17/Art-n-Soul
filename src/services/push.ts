@@ -1,5 +1,6 @@
 import "server-only";
 import { sendNotification } from "web-push";
+import { brand } from "@/config/brand";
 import { PUSH_OFF, readPushChannel } from "@/config/channels";
 import { createPrivilegedClient } from "@/lib/supabase/admin";
 
@@ -47,7 +48,7 @@ export async function pushPending() {
     const allowed = new Set(staff.data.map((s) => s.user_id));
     const chosen = new Map(preferences.data.map((p) => [p.user_id, p.push_kinds]));
     const wants = (user: string, kind: string) => (chosen.get(user) ?? ["order", "request", "enquiry", "cancellation", "stock", "attention", "system"]).includes(kind);
-    await Promise.all(claimed.flatMap((n) => devices.data.filter((d) => allowed.has(d.user_id) && wants(d.user_id, n.kind)).map((d) => sendTo(d, { id: n.id, title: n.title, body: "Open the dashboard to see it.", href: n.href }))));
+    await Promise.all(claimed.flatMap((n) => devices.data.filter((d) => allowed.has(d.user_id) && wants(d.user_id, n.kind)).map((d) => sendTo(d, { id: n.id, title: `${brand.name}: ${n.title}`, body: "Open the dashboard to see it.", href: n.href }))));
   } catch (error) {
     console.error("[push]", error instanceof Error ? error.message : error);
   }
@@ -58,7 +59,7 @@ export async function pushTest(userId: string) {
   if (!pushChannel.ready) return { ok: false, message: "Push is not set up yet. See PWA_SETUP.md." };
   const { data } = await createPrivilegedClient().from("push_subscriptions").select("id, endpoint, p256dh, auth, device").eq("user_id", userId).eq("is_active", true).throwOnError();
   if (!data.length) return { ok: false, message: "No device is signed up yet. Turn notifications on first." };
-  const results = await Promise.all(data.map((d) => sendTo(d, { id: null, title: "Notifications are working", body: "New orders and requests will appear like this.", href: "/admin/notifications" })));
+  const results = await Promise.all(data.map((d) => sendTo(d, { id: null, title: `${brand.name} notifications are working`, body: "New orders and requests will appear like this.", href: "/admin/notifications" })));
   const sent = results.filter((r) => r.status === "sent").length;
   return sent ? { ok: true, message: `Sent to ${sent} ${sent === 1 ? "device" : "devices"}` } : { ok: false, message: results[0]!.status === "expired" ? "This device's sign-up has expired. Turn notifications off and on again." : `The push service refused it: ${results[0]!.problem}` };
 }

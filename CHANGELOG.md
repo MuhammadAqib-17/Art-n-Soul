@@ -13,6 +13,9 @@
 - Setup, check and live test commands, demonstration content, and guides.
 
 ### 28 December 2026
+- Fixed: several large photographs in one custom request could be refused on Vercel, which limits a request to 4.5 MB. The browser now shrinks them to fit.
+- Changed: the store is now called Art n Soul, with its own logo on the website, dashboard, invoices, emails, browser tab, installed app and shared links.
+- Changed: the homepage no longer shows "Special Offers" and "Already Taken to Heart". The offers page and discounts work as before.
 - Changed: new design for the whole store, the customer account and the dashboard, in ivory, forest green and gold.
 - Added: header with shop and collection menus, search with pictures and prices, and a new footer.
 - Added: homepage sections for categories, popular pieces, offers, the artist, the studio and questions.

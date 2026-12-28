@@ -4,7 +4,7 @@ import { ImagePlus, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Button, buttonClass, ButtonLink } from "../ui/button";
 import { Honeypot, Input, Select, Textarea } from "../ui/field";
-import { shrinkImage } from "@/lib/client-images";
+import { MAX_REQUEST_BYTES, shrinkImage } from "@/lib/client-images";
 import { artworkTypes, budgetRanges, commissionSchema } from "@/validations";
 import { FormMessage, FormSuccess } from "./feedback";
 import { useIdempotencyKey, useSubmit } from "@/hooks/use-submit";
@@ -26,7 +26,7 @@ export function CommissionForm({ defaults, artwork, whatsapp }: { defaults?: Def
 
   const { status, errors, message, data, onSubmit, formRef, reset } = useSubmit<{ reference: string }>(commissionSchema, async (form) => {
     form.delete("references");
-    for (const { file } of files) form.append("references", await shrinkImage(file, 1800));
+    for (const { file } of files) form.append("references", await shrinkImage(file, 1800, MAX_REQUEST_BYTES / files.length));
     return fetch("/api/custom-requests", { method: "POST", body: form });
   }, { prepare: (form) => { form.set("idempotency_key", key.get()); if (inspiredBy) form.set("artwork_id", inspiredBy.id); } });
 

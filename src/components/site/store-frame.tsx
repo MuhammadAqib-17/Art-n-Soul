@@ -3,7 +3,7 @@ import { Eye } from "lucide-react";
 import { WishlistProvider } from "@/components/shop/wishlist";
 import { MotionProvider } from "@/components/ui/reveal";
 import { ToastProvider } from "@/components/ui/toast";
-import { brand } from "@/config/brand";
+import { absolute, brand, logos } from "@/config/brand";
 import { showMockProducts } from "@/config/data-source";
 import { getUser } from "@/lib/auth";
 import { formatPrice } from "@/lib/format";
@@ -50,7 +50,7 @@ export async function StoreFrame({ children }: { children: ReactNode }) {
               </p>
             )}
             <JsonLd data={{
-              "@context": "https://schema.org", "@type": "ArtGallery", name: brand.name, url: brand.siteUrl,
+              "@context": "https://schema.org", "@type": "ArtGallery", name: brand.name, url: brand.siteUrl, logo: absolute(logos.light.full.src), image: absolute(logos.share.src),
               ...(brand.tagline && { slogan: brand.tagline }), ...(sameAs.length && { sameAs }),
               ...(contact.email && { email: contact.email }), ...(contact.whatsapp && { telephone: `+${contact.whatsapp}` }), ...(contact.location && { address: contact.location }),
             }} />

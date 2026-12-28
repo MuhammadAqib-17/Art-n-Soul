@@ -20,6 +20,7 @@ import { getFaqs, getSections } from "@/services/content";
 import { getBanners } from "@/services/promotions";
 import { load } from "@/services/public-client";
 import { getSiteSettings } from "@/services/settings";
+import { brand, logos } from "@/config/brand";
 import { generalEnquiryMessage, whatsappLink } from "@/lib/format";
 import { parseFilters } from "@/lib/shop-filters";
 
@@ -28,7 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const image = collections.ok ? collections.data.find((c) => c.imageUrl)?.imageUrl : null;
   return {
     alternates: { canonical: "/" }, ...(seo.title && { title: { absolute: seo.title } }), ...(seo.description && { description: seo.description }),
-    openGraph: { url: "/", ...(seo.title && { title: seo.title }), ...(seo.description && { description: seo.description }), ...(image && { images: [image] }) },
+    openGraph: { type: "website", siteName: brand.name, url: "/", ...(seo.title && { title: seo.title }), ...(seo.description && { description: seo.description }), images: [logos.share.src, ...(image ? [image] : [])] },
   };
 }
 

@@ -1,6 +1,6 @@
-# Premium painting store
+# Art n Soul
 
-A website for one artist: a shop with cash on delivery, custom artwork requests, customer accounts, and a dashboard to run it all, installable as an app.
+The website of one artist: a shop with cash on delivery, custom artwork requests, customer accounts, and a dashboard to run it all, installable as an app.
 
 Built with Next.js, TypeScript, Tailwind CSS and Supabase (database, sign-in, image storage and live updates). Resend sends emails and Web Push sends phone alerts. Both are optional.
 
@@ -32,7 +32,7 @@ Put these in `.env` in the project folder (`.env.example` is the empty form). Na
 | `NEXT_PUBLIC_BRAND_TAGLINE` | You choose it | No |
 | `NEXT_PUBLIC_CURRENCY` | A currency code, `PKR` | Yes |
 | `NEXT_PUBLIC_SITE_URL` | Your website's address. `http://localhost:3000` on your computer | Yes |
-| `NEXT_PUBLIC_LOGO_URL` | See "Change the logo" below | No |
+| `NEXT_PUBLIC_LOGO_URL` | Leave it empty to use the logos in `public/brand`. See "Logo" below | No |
 | `NEXT_PUBLIC_WHATSAPP_NUMBER` | Your number with country code, digits only: `923001234567` | No |
 | `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_BUSINESS_LOCATION` | Your details | No |
 | `NEXT_PUBLIC_INSTAGRAM_URL`, `NEXT_PUBLIC_TIKTOK_URL`, `NEXT_PUBLIC_FACEBOOK_URL` | Your profile pages, full https links | No |
@@ -66,7 +66,18 @@ The dashboard always works with the real store. A published site ignores the swi
 
 **Brand name, tagline, currency:** in `.env`. They change everywhere: pages, emails, invoices, the app.
 
-**Logo:** put the image in the `public` folder, for example `public/logo.png`, and set `NEXT_PUBLIC_LOGO_URL="/logo.png"`. Without one, the store's name is used as the logo. PNG is best, because emails cannot show SVG.
+**Logo:** the files are in `public/brand`. To change one, replace it with a picture of the same name and size.
+
+| File | Used for |
+| --- | --- |
+| `logo-light.png`, `logo-dark.png` | Logo with the easel: invoices and dashboard sign-in (light), footer (dark) |
+| `logo-compact-light.png`, `logo-compact-dark.png` | Name and leaves: website header (light), dashboard (dark) |
+| `mark-light.png`, `mark-dark.png` | The leafy A alone, for very small places |
+| `logo-full-light.png`, `logo-full-dark.png` | The whole logo with its line of words, on a transparent background |
+| `logo-email.png`, `share.png` | Emails, and links shared on social media |
+| `app-192.png`, `app-512.png`, `app-512-maskable.png`, `badge-96.png` | Installed dashboard and alerts |
+
+"Light" files are for light backgrounds and "dark" files for green ones. The browser tab icons are `favicon.ico`, `icon.png` and `apple-icon.png` in `src/app`. The list of files and sizes is in `src/config/brand.ts`. To use one picture of your own everywhere instead, set `NEXT_PUBLIC_LOGO_URL` to its address.
 
 **WhatsApp, email, address, social links:** in Dashboard > Settings. What you enter there wins over `.env`. Empty items are hidden from the website.
 

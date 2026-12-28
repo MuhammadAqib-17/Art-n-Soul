@@ -1,5 +1,6 @@
 import "server-only";
 import { Resend } from "resend";
+import { brand } from "@/config/brand";
 import { EMAIL_OFF, readEmailChannel } from "@/config/channels";
 import { createPrivilegedClient } from "@/lib/supabase/admin";
 import { enquiryEmail, orderEmail, renderEmail, requestEmail, testEmailContent, type Content, type EmailTemplate } from "./email-templates";
@@ -14,6 +15,8 @@ import { getSiteSettings } from "./settings";
  */
 export type { EmailTemplate };
 export const emailChannel = readEmailChannel(process.env);
+/** A sender written as a plain address still arrives under the store's name. */
+const sender = emailChannel.from.includes("<") ? emailChannel.from : `${brand.name} <${emailChannel.from}>`;
 /** An email still "queued" after this long was interrupted, for example by a restart. */
 export const STUCK_AFTER_MS = 15 * 60_000;
 
@@ -53,7 +56,7 @@ async function deliver(logId: string, content: Content, before: number) {
     // One key for all tries, so Resend itself refuses a duplicate. A later "Send again"
     // follows a recorded failure and may have new content, so it gets a new key.
     const { data, error } = await new Resend(emailChannel.key).emails
-      .send({ from: emailChannel.from, to: content.to, subject: content.subject, html, text, ...(contact.email && { replyTo: contact.email }) }, { idempotencyKey: `email-${logId}-${before}` })
+      .send({ from: sender, to: content.to, subject: content.subject, html, text, ...(contact.email && { replyTo: contact.email }) }, { idempotencyKey: `email-${logId}-${before}` })
       .catch((e: unknown) => ({ data: null, error: { message: e instanceof Error ? e.message : "No answer from Resend", statusCode: 500 } }));
     attempts++;
     if (!error) {
